@@ -4,6 +4,6 @@ This project intends to correlate Trump's tweets with the Dow Jones Industrial A
 
 This project will be using UML documentation to understand how the user will engage with the platform and follow a SCRUM methodology for development. 
 
-Please refer to the Code of Conduct, Issue Template, and Contributing Template for information about how to get involved with the project. 
+Please refer to CONTRIBUTING.md for information about how to get involved with the project. 
 
 This project is licensed with the Apache License Version 2.0 
